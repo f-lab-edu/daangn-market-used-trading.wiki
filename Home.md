@@ -5,8 +5,10 @@
 </p>
 
 
-<p align="center">"중고 거래부터 동네 정보까지"<br> <span style=color:#ff8a3d>당근마켓</span>을 모티브로 만든 중고거래 플팻폼 API 서버 프로젝트입니다.</p>
+<p align="center">"중고 거래부터 동네 정보까지"<br> <span style=color:#ff8a3d>당근마켓</span>을 모티브로 만든 중고거래 플랫폼 API 서버 프로젝트입니다.</p>
 
+<div align="right">
+<a href="https://hits.seeyoufarm.com"><img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Ff-lab-edu%2Fdaangn-market-used-trading%2Fwiki&count_bg=%2379C83D&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/></a></div>
 <br>
 <br>
 
@@ -40,7 +42,11 @@
 <br>
 <br>
 
-<h3>프로젝트 구성도</h3>
+<h3>프로젝트 도큐먼트</h3>
+
+프로젝트를 진행하면서 고민하고 학습한 내용들을 정리한 Notion 페이지 입니다.
+* [당근마켓 API 서버 토이 프로젝트 Notion 아카이브](https://www.notion.so/API-7b1cf4d2588640988d53cefed8cf6c79)
+
 
 
 
