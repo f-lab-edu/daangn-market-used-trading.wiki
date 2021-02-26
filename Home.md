@@ -45,7 +45,6 @@
 <h3>프로젝트 도큐먼트</h3>
 
 프로젝트를 진행하면서 고민하고 학습한 내용들을 정리한 Notion 페이지 입니다.
-* [당근마켓 API 서버 토이 프로젝트 Notion 아카이브](https://www.notion.so/API-7b1cf4d2588640988d53cefed8cf6c79)
 
 
 
